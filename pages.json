@@ -1,0 +1,222 @@
+{
+  "tabBar": {
+    "color": "#AAAAAA",
+    "selectedColor": "#E60012",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "./static/tabbar/index.png",
+        "selectedIconPath": "./static/tabbar/index_active.png"
+      },
+      {
+        "pagePath": "pages/menu/menu",
+        "text": "点餐",
+        "iconPath": "./static/tabbar/menu.png",
+        "selectedIconPath": "./static/tabbar/menu_active.png"
+      },
+      {
+        "pagePath": "pages/order/order",
+        "text": "订单",
+        "iconPath": "./static/tabbar/order.png",
+        "selectedIconPath": "./static/tabbar/order_active.png"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的",
+        "iconPath": "./static/tabbar/mine.png",
+        "selectedIconPath": "./static/tabbar/mine_active.png"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/menu/menu",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "点餐"
+      }
+    },
+    {
+      "path": "pages/order/order",
+      "style": {
+        "navigationBarTitleText": "订单",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mine/mine",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages/menu-subs",
+      "pages": [
+        {
+          "path": "search",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "搜索"
+          }
+        },
+        {
+          "path": "product-detail",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "商品详情"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/order-subs",
+      "pages": [
+        {
+          "path": "order-detail/order-detail",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "订单详情"
+          }
+        },
+        {
+          "path": "settlement",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "订单结算"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/store",
+      "pages": [
+        {
+          "path": "list/list",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "门店列表"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/customer-center",
+      "pages": [
+        {
+          "path": "wallet/wallet",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "我的余额"
+          }
+        },
+        {
+          "path": "rights/rights",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "会员等级权益"
+          }
+        },
+        {
+          "path": "userinfo/userinfo",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "个人资料 "
+          }
+        },
+        {
+          "path": "coins/coins",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "我的雪王币"
+          }
+        },
+        {
+          "path": "coins-detail/coins-detail",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "雪王币明细"
+          }
+        },
+        {
+          "path": "auth/auth",
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "授权登录"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/marketing",
+      "pages": [
+        {
+          "path": "coupons/coupons",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "优惠券"
+          }
+        },
+        {
+          "path": "coupon-rule/coupon-rule",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "优惠券规则"
+          }
+        },
+        {
+          "path": "gift-card/gift-card",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "雪王礼品卡"
+          }
+        },
+        {
+          "path": "gift-card-detail/gift-card-detail",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "选择礼品卡"
+          }
+        },
+        {
+          "path": "exchange/exchange",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "兑换中心"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/activity",
+      "pages": [
+        {
+          "path": "mosushop/mosushop",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "雪王魔法铺"
+          }
+        }
+      ]
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#fff",
+    "backgroundColor": "#F4F4F7"
+  },
+  "uniIdRouter": {}
+}

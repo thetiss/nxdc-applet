@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": "超低折扣,#F34747",
+    "title": "满4元立减1元 ",
+    "salePrice": null,
+    "credits": 688
+  },
+  {
+    "id": 2,
+    "image": "/pages/activity/static/mosushop/images/4.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "85折饮品券",
+    "salePrice": null,
+    "credits": 888
+  },
+  {
+    "id": 3,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "满10元立减1元 ",
+    "salePrice": null,
+    "credits": 388
+  },
+  {
+    "id": 4,
+    "image": "/pages/activity/static/mosushop/images/4.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "88折饮品券",
+    "salePrice": null,
+    "credits": 588
+  }
+]

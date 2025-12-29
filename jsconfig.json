@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es2015",
+    "lib": ["es2015", "dom", "es2015.promise"],
+    "allowJs": true,
+    "moduleResolution": "node",
+    "noImplicitAny": false,
+    "strict": false
+  },
+  "vueCompilerOptions": {
+    "globalTypesPath": "./types/vue-global.d.ts"
+  },
+  "include": ["**/*.js", "**/*.vue"],
+  "exclude": ["node_modules"]
+}

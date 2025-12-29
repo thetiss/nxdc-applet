@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "image": "/pages/activity/static/mosushop/images/4.png",
+    "tagClasses": "custom",
+    "tagText": "超低折扣",
+    "title": "满4元立减1元 ",
+    "salePrice": null,
+    "credits": 688
+  },
+  {
+    "id": 2,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "满10元立减1元 ",
+    "salePrice": null,
+    "credits": 388
+  },
+  {
+    "id": 3,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "满12元立减2元 ",
+    "salePrice": null,
+    "credits": 688
+  },
+  {
+    "id": 4,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "满15元立减2元 ",
+    "salePrice": null,
+    "credits": 500
+  },
+  {
+    "id": 5,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "5元满减券",
+    "salePrice": null,
+    "credits": 588
+  },
+  {
+    "id": 6,
+    "image": "/pages/activity/static/mosushop/images/4.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "10元满减券",
+    "salePrice": null,
+    "credits": 588
+  }
+]

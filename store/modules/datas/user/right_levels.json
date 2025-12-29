@@ -1,0 +1,554 @@
+[
+  {
+    "levelType": 1,
+    "levelName": "微雪花",
+    "growthValueMin": 0,
+    "growthValueMax": 30,
+    "currentLevelTxt": null,
+    "currentLevelRightsNum": 6,
+    "nextLevelTxt": "生日福利",
+    "nextLevelRightsNum": 10,
+    "categoryRights": [
+      {
+        "selected": true,
+        "category": 1,
+        "categoryName": "每日礼",
+        "rights": [
+          {
+            "id": "2",
+            "rightName": "周二抵现日",
+            "assistDesc": "雪王币当钱花",
+            "imgs": "/static/images/mine/right-icon/1-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "3",
+            "rightName": "周三会员日",
+            "assistDesc": "满12元减2元",
+            "imgs": "/static/images/mine/right-icon/1-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "4",
+            "rightName": "周四加料日",
+            "assistDesc": "满12元可享",
+            "imgs": "/static/images/mine/right-icon/1-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "5",
+            "rightName": "周五秒杀日",
+            "assistDesc": "雪王币秒杀券",
+            "imgs": "/static/images/mine/right-icon/1-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "1",
+            "rightName": "周一咖啡日",
+            "assistDesc": "美式3.99起",
+            "imgs": "/static/images/mine/right-icon/1-2.png",
+            "isHasRight": 1
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 2,
+        "categoryName": "成长礼",
+        "rights": [
+          {
+            "id": "6",
+            "rightName": "新手礼包",
+            "assistDesc": "20元券包",
+            "imgs": "/static/images/mine/right-icon/1-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "7",
+            "rightName": "生日福利",
+            "assistDesc": "优惠券7折起",
+            "imgs": "/static/images/mine/right-icon/1-2.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "8",
+            "rightName": "等级加速",
+            "assistDesc": "速度+10%",
+            "imgs": "/static/images/mine/right-icon/1-2.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "9",
+            "rightName": "升级礼包",
+            "assistDesc": "优惠低至85折",
+            "imgs": "/static/images/mine/right-icon/1-3.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "10",
+            "rightName": "新品试饮",
+            "assistDesc": "领新品88折券",
+            "imgs": "/static/images/mine/right-icon/1-1.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "11",
+            "rightName": "闲时优惠",
+            "assistDesc": "每周1张9折券",
+            "imgs": "/static/images/mine/right-icon/1-2.png",
+            "isHasRight": 0
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 3,
+        "categoryName": "心意礼",
+        "rights": [
+          {
+            "id": "12",
+            "rightName": "客服绿色通道",
+            "assistDesc": "优先接线",
+            "imgs": "/static/images/mine/right-icon/1-1.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "13",
+            "rightName": "周边特价",
+            "assistDesc": "最低8折买周边",
+            "imgs": "/static/images/mine/right-icon/1-2.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "14",
+            "rightName": "免费一袋冰",
+            "assistDesc": "敬请期待",
+            "imgs": "/static/images/mine/right-icon/1-3.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "15",
+            "rightName": "音乐节门票",
+            "assistDesc": "免费抽门票",
+            "imgs": "/static/images/mine/right-icon/1-1.png",
+            "isHasRight": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "levelType": 2,
+    "levelName": "小雪球",
+    "growthValueMin": 31,
+    "growthValueMax": 100,
+    "currentLevelTxt": "生日福利",
+    "currentLevelRightsNum": 10,
+    "nextLevelTxt": "新品试饮",
+    "nextLevelRightsNum": 12,
+    "categoryRights": [
+      {
+        "selected": true,
+        "category": 1,
+        "categoryName": "每日礼",
+        "rights": [
+          {
+            "id": "2",
+            "rightName": "周二抵现日",
+            "assistDesc": "雪王币当钱花",
+            "imgs": "/static/images/mine/right-icon/2-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "3",
+            "rightName": "周三会员日",
+            "assistDesc": "满12元减2元",
+            "imgs": "/static/images/mine/right-icon/2-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "4",
+            "rightName": "周四加料日",
+            "assistDesc": "满12元可享",
+            "imgs": "/static/images/mine/right-icon/2-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "5",
+            "rightName": "周五秒杀日",
+            "assistDesc": "雪王币秒杀券",
+            "imgs": "/static/images/mine/right-icon/2-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "1",
+            "rightName": "周一咖啡日",
+            "assistDesc": "美式3.99起",
+            "imgs": "/static/images/mine/right-icon/2-1.png",
+            "isHasRight": 1
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 2,
+        "categoryName": "成长礼",
+        "rights": [
+          {
+            "id": "6",
+            "rightName": "新手礼包",
+            "assistDesc": "20元券包",
+            "imgs": "/static/images/mine/right-icon/2-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "7",
+            "rightName": "生日福利",
+            "assistDesc": "优惠券7折起",
+            "imgs": "/static/images/mine/right-icon/2-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "8",
+            "rightName": "等级加速",
+            "assistDesc": "速度+10%",
+            "imgs": "/static/images/mine/right-icon/2-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "9",
+            "rightName": "升级礼包",
+            "assistDesc": "优惠低至85折",
+            "imgs": "/static/images/mine/right-icon/2-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "10",
+            "rightName": "新品试饮",
+            "assistDesc": "领新品88折券",
+            "imgs": "/static/images/mine/right-icon/2-2.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "11",
+            "rightName": "闲时优惠",
+            "assistDesc": "每周1张9折券",
+            "imgs": "/static/images/mine/right-icon/2-1.png",
+            "isHasRight": 1
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 3,
+        "categoryName": "心意礼",
+        "rights": [
+          {
+            "id": "12",
+            "rightName": "客服绿色通道",
+            "assistDesc": "优先接线",
+            "imgs": "/static/images/mine/right-icon/2-3.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "13",
+            "rightName": "周边特价",
+            "assistDesc": "最低8折买周边",
+            "imgs": "/static/images/mine/right-icon/2-1.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "14",
+            "rightName": "免费一袋冰",
+            "assistDesc": "敬请期待",
+            "imgs": "/static/images/mine/right-icon/2-1.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "15",
+            "rightName": "音乐节门票",
+            "assistDesc": "免费抽门票",
+            "imgs": "/static/images/mine/right-icon/2-1.png",
+            "isHasRight": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "levelType": 3,
+    "levelName": "大雪人",
+    "growthValueMin": 101,
+    "growthValueMax": 1000,
+    "currentLevelTxt": "新品试饮",
+    "currentLevelRightsNum": 12,
+    "nextLevelTxt": "周边特价",
+    "nextLevelRightsNum": 15,
+    "categoryRights": [
+      {
+        "selected": true,
+        "category": 1,
+        "categoryName": "每日礼",
+        "rights": [
+          {
+            "id": "2",
+            "rightName": "周二抵现日",
+            "assistDesc": "雪王币当钱花",
+            "imgs": "/static/images/mine/right-icon/3-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "3",
+            "rightName": "周三会员日",
+            "assistDesc": "满12元减2元",
+            "imgs": "/static/images/mine/right-icon/3-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "4",
+            "rightName": "周四加料日",
+            "assistDesc": "满12元可享",
+            "imgs": "/static/images/mine/right-icon/3-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "5",
+            "rightName": "周五秒杀日",
+            "assistDesc": "雪王币秒杀券",
+            "imgs": "/static/images/mine/right-icon/3-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "1",
+            "rightName": "周一咖啡日",
+            "assistDesc": "美式3.99起",
+            "imgs": "/static/images/mine/right-icon/3-3.png",
+            "isHasRight": 1
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 2,
+        "categoryName": "成长礼",
+        "rights": [
+          {
+            "id": "6",
+            "rightName": "新手礼包",
+            "assistDesc": "20元券包",
+            "imgs": "/static/images/mine/right-icon/3-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "7",
+            "rightName": "生日福利",
+            "assistDesc": "优惠券7折起",
+            "imgs": "/static/images/mine/right-icon/3-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "8",
+            "rightName": "等级加速",
+            "assistDesc": "速度+10%",
+            "imgs": "/static/images/mine/right-icon/3-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "9",
+            "rightName": "升级礼包",
+            "assistDesc": "优惠低至85折",
+            "imgs": "/static/images/mine/right-icon/3-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "10",
+            "rightName": "新品试饮",
+            "assistDesc": "领新品88折券",
+            "imgs": "/static/images/mine/right-icon/3-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "11",
+            "rightName": "闲时优惠",
+            "assistDesc": "每周1张9折券",
+            "imgs": "/static/images/mine/right-icon/3-2.png",
+            "isHasRight": 1
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 3,
+        "categoryName": "心意礼",
+        "rights": [
+          {
+            "id": "12",
+            "rightName": "客服绿色通道",
+            "assistDesc": "优先接线",
+            "imgs": "/static/images/mine/right-icon/3-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "13",
+            "rightName": "周边特价",
+            "assistDesc": "最低8折买周边",
+            "imgs": "/static/images/mine/right-icon/3-2.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "14",
+            "rightName": "免费一袋冰",
+            "assistDesc": "敬请期待",
+            "imgs": "/static/images/mine/right-icon/3-1.png",
+            "isHasRight": 0
+          },
+          {
+            "id": "15",
+            "rightName": "音乐节门票",
+            "assistDesc": "免费抽门票",
+            "imgs": "/static/images/mine/right-icon/3-1.png",
+            "isHasRight": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "levelType": 4,
+    "levelName": "冰雪王",
+    "growthValueMin": 1001,
+    "growthValueMax": null,
+    "currentLevelTxt": "周边特价",
+    "currentLevelRightsNum": 15,
+    "nextLevelTxt": null,
+    "nextLevelRightsNum": 0,
+    "categoryRights": [
+      {
+        "selected": true,
+        "category": 1,
+        "categoryName": "每日礼",
+        "rights": [
+          {
+            "id": "2",
+            "rightName": "周二抵现日",
+            "assistDesc": "雪王币当钱花",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "3",
+            "rightName": "周三会员日",
+            "assistDesc": "满12元减2元",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "4",
+            "rightName": "周四加料日",
+            "assistDesc": "满12元可享",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "5",
+            "rightName": "周五秒杀日",
+            "assistDesc": "雪王币秒杀券",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "1",
+            "rightName": "周一咖啡日",
+            "assistDesc": "美式3.99起",
+            "imgs": "/static/images/mine/right-icon/4-1.png",
+            "isHasRight": 1
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 2,
+        "categoryName": "成长礼",
+        "rights": [
+          {
+            "id": "6",
+            "rightName": "新手礼包",
+            "assistDesc": "20元券包",
+            "imgs": "/static/images/mine/right-icon/4-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "7",
+            "rightName": "生日福利",
+            "assistDesc": "优惠券7折起",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "8",
+            "rightName": "等级加速",
+            "assistDesc": "速度+10%",
+            "imgs": "/static/images/mine/right-icon/4-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "9",
+            "rightName": "升级礼包",
+            "assistDesc": "优惠低至85折",
+            "imgs": "/static/images/mine/right-icon/4-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "10",
+            "rightName": "新品试饮",
+            "assistDesc": "领新品88折券",
+            "imgs": "/static/images/mine/right-icon/4-1.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "11",
+            "rightName": "闲时优惠",
+            "assistDesc": "每周1张9折券",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          }
+        ]
+      },
+      {
+        "selected": false,
+        "category": 3,
+        "categoryName": "心意礼",
+        "rights": [
+          {
+            "id": "12",
+            "rightName": "客服绿色通道",
+            "assistDesc": "优先接线",
+            "imgs": "/static/images/mine/right-icon/4-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "13",
+            "rightName": "周边特价",
+            "assistDesc": "最低8折买周边",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "14",
+            "rightName": "免费一袋冰",
+            "assistDesc": "敬请期待",
+            "imgs": "/static/images/mine/right-icon/4-3.png",
+            "isHasRight": 1
+          },
+          {
+            "id": "15",
+            "rightName": "音乐节门票",
+            "assistDesc": "免费抽门票",
+            "imgs": "/static/images/mine/right-icon/4-2.png",
+            "isHasRight": 1
+          }
+        ]
+      }
+    ]
+  }
+]

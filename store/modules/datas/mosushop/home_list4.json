@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "美团外卖红包天天领",
+    "salePrice": null,
+    "credits": 19
+  },
+  {
+    "id": 2,
+    "image": "/pages/activity/static/mosushop/images/12.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "饿了么红包大狂欢",
+    "salePrice": null,
+    "credits": 19
+  },
+  {
+    "id": 3,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "爱奇艺黄金会员63折购",
+    "salePrice": null,
+    "credits": 19
+  },
+  {
+    "id": 4,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "抽王者荣耀传说皮肤",
+    "salePrice": null,
+    "credits": 19
+  },
+  {
+    "id": 5,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "淘票票观影礼包",
+    "salePrice": null,
+    "credits": 19
+  },
+  {
+    "id": 6,
+    "image": "/pages/activity/static/mosushop/images/12.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "酷狗音乐概念版vip-7天",
+    "salePrice": null,
+    "credits": 19
+  }
+]

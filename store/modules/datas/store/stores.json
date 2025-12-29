@@ -1,0 +1,182 @@
+[
+  {
+    "shopName": "蜜雪冰城（城市广场店）",
+    "operationTime": "10:00-21:55",
+    "distance": "568m",
+    "regionName": "四川省广元市成华区",
+    "shopAddress": "西城区解放大道未来城别墅群15号",
+    "longitude": 113.888452,
+    "latitude": 22.554475
+  },
+  {
+    "shopName": "蜜雪冰城（中心商业街店）",
+    "operationTime": "09:00-23:20",
+    "distance": "965m",
+    "regionName": "黑龙江省齐齐哈尔市秦淮区",
+    "shopAddress": "经开区解放大道未来城酒店8号",
+    "longitude": 113.88222,
+    "latitude": 22.561932
+  },
+  {
+    "shopName": "蜜雪冰城（文化广场店）",
+    "operationTime": "08:50-24:00",
+    "distance": "1.2km",
+    "regionName": null,
+    "shopAddress": "经开区中山路梦想小镇写字楼15号",
+    "longitude": 113.893995,
+    "latitude": 22.549083
+  },
+  {
+    "shopName": "蜜雪冰城（科技园区店）",
+    "operationTime": "00:00-01:00,09:00-24:00",
+    "distance": "1.5km",
+    "regionName": null,
+    "shopAddress": "中心区建设路20号",
+    "longitude": 113.895662,
+    "latitude": 22.559647
+  },
+  {
+    "shopName": "蜜雪冰城（大学城店）",
+    "operationTime": "00:00-00:40,09:00-23:59",
+    "distance": "1.6km",
+    "regionName": null,
+    "shopAddress": "西城区中山路未来城餐厅8号4层",
+    "longitude": 113.897565,
+    "latitude": 22.558181
+  },
+  {
+    "shopName": "蜜雪冰城（金融中心店）",
+    "operationTime": "00:00-01:00,09:00-24:00",
+    "distance": "2.0km",
+    "regionName": "天津市温江区",
+    "shopAddress": "南城区中山路绿色家园C座25号",
+    "longitude": 113.872418,
+    "latitude": 22.568094
+  },
+  {
+    "shopName": "蜜雪冰城（体育中心店）",
+    "operationTime": "10:00-23:00",
+    "distance": "2.1km",
+    "regionName": "内蒙古自治区通辽市天河区",
+    "shopAddress": "南城区解放大道C座12号",
+    "longitude": 113.868264,
+    "latitude": 22.566653
+  },
+  {
+    "shopName": "蜜雪冰城（火车站店）",
+    "operationTime": "08:45-23:45",
+    "distance": "2.2km",
+    "regionName": null,
+    "shopAddress": "中心区人民路未来城商业大厦15号1层",
+    "longitude": 113.876877,
+    "latitude": 22.572277
+  },
+  {
+    "shopName": "蜜雪冰城（汽车站店）",
+    "operationTime": "00:00-24:00",
+    "distance": "2.2km",
+    "regionName": null,
+    "shopAddress": "高新区文化路梦想小镇20号",
+    "longitude": 113.898535,
+    "latitude": 22.567133
+  },
+  {
+    "shopName": "蜜雪冰城（机场店）",
+    "operationTime": "00:00-01:00,08:40-23:59",
+    "distance": "2.3km",
+    "regionName": "河南省安阳市滨江区",
+    "shopAddress": "北城区人民路别墅群5号",
+    "longitude": 113.869688,
+    "latitude": 22.569489
+  },
+  {
+    "shopName": "蜜雪冰城（旅游景区店）",
+    "operationTime": "10:00-23:00",
+    "distance": "2.4km",
+    "regionName": "云南省丽江市余杭区",
+    "shopAddress": "中心区中山路和谐社区1号",
+    "longitude": 113.869384,
+    "latitude": 22.570342
+  },
+  {
+    "shopName": "蜜雪冰城（购物中心店）",
+    "operationTime": "09:45-23:59",
+    "distance": "2.5km",
+    "regionName": "广西壮族自治区柳州市秦淮区",
+    "shopAddress": "南城区文化路5号",
+    "longitude": 113.874166,
+    "latitude": 22.573863
+  },
+  {
+    "shopName": "蜜雪冰城（步行街店）",
+    "operationTime": "10:15-23:15",
+    "distance": "2.5km",
+    "regionName": "内蒙古自治区鄂尔多斯市鼓楼区",
+    "shopAddress": "南城区中山路幸福家园公寓楼8号",
+    "longitude": 113.905158,
+    "latitude": 22.562574
+  },
+  {
+    "shopName": "蜜雪冰城（居民区店）",
+    "operationTime": "09:00-23:30",
+    "distance": "2.7km",
+    "regionName": "宁夏回族自治区中卫市中心区",
+    "shopAddress": "经开区建设路20号",
+    "longitude": 113.903813,
+    "latitude": 22.568363
+  },
+  {
+    "shopName": "蜜雪冰城（商务区店）",
+    "operationTime": "00:00-02:00,11:00-24:00",
+    "distance": "2.8km",
+    "regionName": "天津市温江区",
+    "shopAddress": "高新区中山路阳光小区别墅群5号3层",
+    "longitude": 113.887238,
+    "latitude": 22.577797
+  },
+  {
+    "shopName": "蜜雪冰城（科技园店）",
+    "operationTime": "01:00-24:00",
+    "distance": "2.9km",
+    "regionName": "陕西省渭南市青白江区",
+    "shopAddress": "北城区解放大道美好家园写字楼15号2层",
+    "longitude": 113.865007,
+    "latitude": 22.573211
+  },
+  {
+    "shopName": "蜜雪冰城（工业园店）",
+    "operationTime": "00:00-02:00,09:30-23:59",
+    "distance": "2.9km",
+    "regionName": "四川省成都市下城区",
+    "shopAddress": "北城区建设路阳光小区公寓楼8号",
+    "longitude": 113.88863,
+    "latitude": 22.579001
+  },
+  {
+    "shopName": "蜜雪冰城（开发区店）",
+    "operationTime": "09:15-23:50",
+    "distance": "2.9km",
+    "regionName": "湖北省宜昌市雨花台区",
+    "shopAddress": "北城区和平路未来城15号",
+    "longitude": 113.897145,
+    "latitude": 22.576286
+  },
+  {
+    "shopName": "蜜雪冰城（新区店）",
+    "operationTime": "09:00-24:00",
+    "distance": "3.0km",
+    "regionName": "福建省三明市虹口区",
+    "shopAddress": "南城区和平路梦想小镇D座8号",
+    "longitude": 113.894414,
+    "latitude": 22.578136
+  },
+  {
+    "shopName": "蜜雪冰城（老城区店）",
+    "operationTime": "00:00-00:30,09:10-24:00",
+    "distance": "3.1km",
+    "regionName": "北京市拱墅区",
+    "shopAddress": "中心区和平路阳光小区1号",
+    "longitude": 113.90043,
+    "latitude": 22.575823
+  }
+]

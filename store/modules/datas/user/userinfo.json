@@ -1,0 +1,21 @@
+{
+    "id": "1",
+    "mobilePhone": "147******10",
+    "mobile": "14766666610",
+    "nickname": null,
+    "image": null,
+    "gender": null,
+    "birthday": null,
+    "birthdayStr": null,
+    "customerPoint": 15,
+    "customerPointExpire": 0,
+    "customerLevel": 2,
+    "customerLevelName": "小雪球会员",
+    "growthValue": 54,
+    "balance": 0,
+    "giftCard": 0,
+    "coins": 54,
+    "coupons": 4,
+    "registerTime": "2024-12-02 20:17:57",
+    "state": "1"
+}

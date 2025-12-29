@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王百变日常盲盒2",
+    "salePrice": null,
+    "credits": 4950
+  },
+  {
+    "id": 2,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "夏季雪王毛绒挂件",
+    "salePrice": null,
+    "credits": 4950
+  },
+  {
+    "id": 3,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王车载香薰盲盒",
+    "salePrice": null,
+    "credits": 10500
+  },
+  {
+    "id": 4,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王头冰格",
+    "salePrice": null,
+    "credits": 7450
+  },
+  {
+    "id": 5,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": "新品,#F34747",
+    "title": "夏季成组小挂件",
+    "salePrice": null,
+    "credits": 6450
+  },
+  {
+    "id": 6,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王洗碗木浆棉",
+    "salePrice": null,
+    "credits": 4950
+  }
+]

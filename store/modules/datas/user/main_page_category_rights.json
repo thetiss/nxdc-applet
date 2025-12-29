@@ -1,0 +1,95 @@
+[
+    {
+        "category": 1,
+        "categoryName": "每日礼",
+        "rights": [
+            {
+                "id": "3",
+                "rightName": "周三会员日",
+                "assistDesc": "满12元减2元",
+                "imgs": "/static/images/mine/right-icon/2-1.png",
+                "buttonText": "去领券",
+                "buttonType": 2,
+                "jumpUrl": "/pages/marketing/coupons/coupons"
+            },
+            {
+                "id": "4",
+                "rightName": "周四加料日",
+                "assistDesc": "满12元可享",
+                "imgs": "/static/images/mine/right-icon/2-2.png",
+                "buttonText": "提醒我",
+                "buttonType": 1,
+                "jumpUrl": "/pages/marketing/coupons/coupons"
+            },
+            {
+                "id": "5",
+                "rightName": "周五秒杀日",
+                "assistDesc": "雪王币秒杀券",
+                "imgs": "/static/images/mine/right-icon/2-3.png",
+                "buttonText": "提醒我",
+                "buttonType": 1,
+                "jumpUrl": ""
+            },
+            {
+                "id": "1",
+                "rightName": "周一咖啡日",
+                "assistDesc": "美式3.99起",
+                "imgs": "/static/images/mine/right-icon/2-1.png",
+                "buttonText": "提醒我",
+                "buttonType": 1,
+                "jumpUrl": "/pages/marketing/coupons/coupons"
+            },
+            {
+                "id": "2",
+                "rightName": "周二抵现日",
+                "assistDesc": "雪王币当钱花",
+                "imgs": "/static/images/mine/right-icon/2-3.png",
+                "buttonText": "",
+                "buttonType": "",
+                "jumpUrl": ""
+            }
+        ]
+    },
+    {
+        "category": 2,
+        "categoryName": "成长礼",
+        "rights": [
+            {
+                "id": "11",
+                "rightName": "闲时优惠",
+                "assistDesc": "每周1张9折券",
+                "imgs": "/static/images/mine/right-icon/2-2.png",
+                "buttonText": "待领取",
+                "buttonType": 2,
+                "jumpUrl": ""
+            },
+            {
+                "id": "7",
+                "rightName": "生日福利",
+                "assistDesc": "优惠券7折起",
+                "imgs": "/static/images/mine/right-icon/2-3.png",
+                "buttonText": "设置生日",
+                "buttonType": 2,
+                "jumpUrl": "/pages/customer-center/userinfo/userinfo"
+            },
+            {
+                "id": "8",
+                "rightName": "等级加速",
+                "assistDesc": "速度+10%",
+                "imgs": "/static/images/mine/right-icon/2-1.png",
+                "buttonText": "去下单",
+                "buttonType": 2,
+                "jumpUrl": "/pages/menu/menu"
+            },
+            {
+                "id": "9",
+                "rightName": "升级礼包",
+                "assistDesc": "优惠低至85折",
+                "imgs": "/static/images/mine/right-icon/2-2.png",
+                "buttonText": "待领取",
+                "buttonType": 2,
+                "jumpUrl": ""
+            }
+        ]
+    }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "templateId": "1",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/6.jpg"
+  },
+  {
+    "templateId": "2",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/1.jpg"
+  },
+  {
+    "templateId": "3",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/4.png"
+  },
+  {
+    "templateId": "4",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/6.jpg"
+  },
+  {
+    "templateId": "5",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/4.png"
+  },
+  {
+    "templateId": "6",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/6.jpg"
+  },
+  {
+    "templateId": "7",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/6.jpg"
+  },
+  {
+    "templateId": "8",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/1.jpg"
+  },
+  {
+    "templateId": "9",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/6.jpg"
+  },
+  {
+    "templateId": "10",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/4.png"
+  },
+  {
+    "templateId": "11",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/1.jpg"
+  },
+  {
+    "templateId": "12",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/4.png"
+  },
+  {
+    "templateId": "13",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/4.png"
+  },
+  {
+    "templateId": "14",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/4.png"
+  },
+  {
+    "templateId": "15",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/6.jpg"
+  },
+  {
+    "templateId": "16",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/1.jpg"
+  },
+  {
+    "templateId": "17",
+    "cardFaceImage": "/pages/marketing/static/giftcard/card-faces/4.png"
+  }
+]

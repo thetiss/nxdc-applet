@@ -1,0 +1,16 @@
+{
+  "name": "mxbc-mp",
+  "version": "1.0.0",
+  "description": "仿蜜雪冰城小程序纯前端模板",
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/tinypuppet/mxbc.git"
+  },
+  "license": "ISC",
+  "author": "tinypuppet",
+  "type": "commonjs",
+  "main": "main.js",
+  "dependencies": {
+    "dayjs": "^1.11.18"
+  }
+}

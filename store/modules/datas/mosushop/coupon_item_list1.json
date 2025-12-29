@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "88折饮品券",
+    "salePrice": null,
+    "credits": 588
+  },
+  {
+    "id": 2,
+    "image": "/pages/activity/static/mosushop/images/4.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "9折饮品券",
+    "salePrice": null,
+    "credits": 588
+  },
+  {
+    "id": 3,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "85折饮品券",
+    "salePrice": null,
+    "credits": 888
+  },
+  {
+    "id": 4,
+    "image": "/pages/activity/static/mosushop/images/4.png",
+    "tagClasses": "custom",
+    "tagText": "免费加料",
+    "title": "免费加1元小料",
+    "salePrice": null,
+    "credits": 188
+  },
+  {
+    "id": 5,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "咖啡系列立减1元",
+    "salePrice": null,
+    "credits": 288
+  },
+  {
+    "id": 6,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "冰鲜柠檬水双杯88折",
+    "salePrice": null,
+    "credits": 388
+  },
+  {
+    "id": 7,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "脆啵啵小料券",
+    "salePrice": null,
+    "credits": 88
+  },
+  {
+    "id": 8,
+    "image": "/pages/activity/static/mosushop/images/3.png",
+    "tagClasses": "custom",
+    "tagText": "双杯低折扣",
+    "title": "第二杯7折",
+    "salePrice": null,
+    "credits": 588
+  },
+  {
+    "id": 9,
+    "image": "/pages/activity/static/mosushop/images/4.png",
+    "tagClasses": "custom",
+    "tagText": "新品",
+    "title": "茉莉奶绿88折饮品券",
+    "salePrice": null,
+    "credits": 288
+  }
+]

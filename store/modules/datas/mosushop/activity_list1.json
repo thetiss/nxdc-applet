@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": "custom",
+    "tagText": "4亿会员",
+    "title": "定制帆布袋",
+    "salePrice": null,
+    "credits": 9000
+  },
+  {
+    "id": 2,
+    "image": "/pages/activity/static/mosushop/images/1.jpg",
+    "tagClasses": "custom",
+    "tagText": "4亿会员",
+    "title": "定制徽章",
+    "salePrice": null,
+    "credits": 13000
+  },
+  {
+    "id": 3,
+    "image": "/pages/activity/static/mosushop/images/1.jpg",
+    "tagClasses": "custom",
+    "tagText": "4亿会员",
+    "title": "定制纪念t恤",
+    "salePrice": null,
+    "credits": 15000
+  },
+  {
+    "id": 4,
+    "image": "/pages/activity/static/mosushop/images/1.jpg",
+    "tagClasses": "custom",
+    "tagText": "4亿会员",
+    "title": "定制帆布袋.",
+    "salePrice": 1800,
+    "credits": 500
+  },
+  {
+    "id": 5,
+    "image": "/pages/activity/static/mosushop/images/5.jpg",
+    "tagClasses": "custom",
+    "tagText": "4亿会员",
+    "title": "定制纪念t恤.",
+    "salePrice": 3900,
+    "credits": 1000
+  },
+  {
+    "id": 6,
+    "image": "/pages/activity/static/mosushop/images/1.jpg",
+    "tagClasses": "custom",
+    "tagText": "4亿会员",
+    "title": "定制徽章.",
+    "salePrice": 2700,
+    "credits": 1000
+  }
+]

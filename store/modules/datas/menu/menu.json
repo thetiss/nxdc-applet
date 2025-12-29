@@ -1,0 +1,5094 @@
+[
+  {
+    "productCategoryId": "1",
+    "categoryNameSale": "本店热销",
+    "products": [
+      {
+        "productId": "1",
+        "productName": "冰鲜柠檬水",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 400,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "大片柠檬看得见，现切现捣超新鲜\n主辅料：柠檬\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。\n",
+        "originPrice": 400,
+        "cornerTag": {
+          "id": 16,
+          "content": "镇店之宝",
+          "shapeType": 1,
+          "bgColor": "#FF0000",
+          "fontColor": "#FFFFFF",
+          "isRec": null
+        },
+        "productTags": [
+          {
+            "id": 10253,
+            "content": "现切现捣",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          },
+          {
+            "id": 10252,
+            "content": "年销量超10亿杯",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#C6574F"
+          }
+        ]
+      },
+      {
+        "productId": "2",
+        "productName": "棒打鲜橙",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "大片橙子真给力，一杯满满有维C\n主辅料：鲜橙、橙柚酱、绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。\n",
+        "originPrice": 600,
+        "productTags": [
+          {
+            "id": 10254,
+            "content": "现切鲜橙",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          },
+          {
+            "id": 10255,
+            "content": "大片果肉",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          }
+        ]
+      },
+      {
+        "productId": "3",
+        "productName": "蜜桃四季春(新)",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "爆爆爆，爆汁水蜜桃！\n“爆汁水蜜桃”指本产品中使用的原料桃果浆，由汁水饱满的水蜜桃加工而来；蜜桃系列内含桃果皮，非外源异物，桃皮过敏者慎用\n主辅料：晶球、冷冻桃果浆、四季春茶汤\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": []
+      },
+      {
+        "productId": "4",
+        "productName": "满杯百香果(升级版)",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热（中杯）"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "满杯百香果，酸酸甜甜满杯香\n主辅料：椰果酱、珍珠、冷冻百香果浆/百香果果浆、绿茶汤\n注：热饮中不含绿茶汤\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n 【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": []
+      },
+      {
+        "productId": "5",
+        "productName": "茉莉奶绿",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "好一朵美丽的茉莉花\n热量≈107大卡/杯，数值以茉莉奶绿(正常冰、不额外加糖)检测估算得出，仅供参考。茉莉奶绿专属杯/普通款杯子随机出餐，各门店专属款杯子数量存在差异，以门店实际为准；茉莉奶绿纸杯为包装容器类，因杯身印刷区域，请勿揭盖（膜）后直接饮用。\n主辅料：鲜牛乳奶基底、绿茶汤 \n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": [
+          {
+            "id": 10173,
+            "content": "0氢化植物油",
+            "type": 1,
+            "bgColor": "#E6F1CD",
+            "fontColor": "#5C8544"
+          },
+          {
+            "id": 10108,
+            "content": "0香精",
+            "type": 1,
+            "bgColor": "#E6F1CD",
+            "fontColor": "#5C8544"
+          },
+          {
+            "id": 10200,
+            "content": "0反式脂肪酸",
+            "type": 1,
+            "bgColor": "#E6F1CD",
+            "fontColor": "#5C8544"
+          }
+        ]
+      },
+      {
+        "productId": "6",
+        "productName": "珍珠奶茶",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "cups": [
+          {
+            "specId": "1423938228389801986",
+            "specName": "中杯",
+            "specPrice": 600
+          },
+          {
+            "specId": "1423938191970660353",
+            "specName": "大杯",
+            "specPrice": 800
+          }
+        ],
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "珍珠Q弹，奶茶经典\n主辅料：珍珠、奶茶汤(红茶汤、奶基底粉)\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "cornerTag": {
+          "id": 18,
+          "content": "经典爆款",
+          "shapeType": 1,
+          "bgColor": "#FF0000",
+          "fontColor": "#FFFFFF",
+          "isRec": null
+        },
+        "productTags": []
+      },
+      {
+        "productId": "7",
+        "productName": "芋圆葡萄(升级版)",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "大颗葡萄肉，酸甜嚼不够\n主辅料：芋圆、冷冻葡萄果肉、冷冻红葡萄汁饮料\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 800,
+        "productTags": []
+      },
+      {
+        "productId": "8",
+        "productName": "高山四季春茶",
+        "productCategoryId": "1",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 400,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "无糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "单纯想喝茶，就喝四季春\n主辅料：四季春茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 400,
+        "productTags": []
+      }
+    ],
+    "cornerTag": {
+      "id": 88,
+      "content": "TOP5",
+      "shapeType": 2,
+      "bgColor": "#FC3F41",
+      "fontColor": "#ffffff",
+      "isRec": 0
+    },
+    "pullType": 1
+  },
+  {
+    "productCategoryId": "2",
+    "categoryNameSale": "隐藏单品",
+    "products": [
+      {
+        "productId": "9",
+        "productName": "高山四季春茶",
+        "productCategoryId": "2",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 400,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "无糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "单纯想喝茶，就喝四季春\n主辅料：四季春茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 400,
+        "productTags": []
+      },
+      {
+        "productId": "10",
+        "productName": "柠檬绿茶",
+        "productCategoryId": "2",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 500,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柠檬绿茶，清爽小当家\n主辅料：柠檬、绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 500,
+        "productTags": []
+      },
+      {
+        "productId": "11",
+        "productName": "布丁奶茶(升级)",
+        "productCategoryId": "2",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "cups": [
+          {
+            "specId": "1423938228389801986",
+            "specName": "中杯",
+            "specPrice": 700
+          },
+          {
+            "specId": "1423938191970660353",
+            "specName": "大杯",
+            "specPrice": 800
+          }
+        ],
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "布丁新升级，奶香味更浓\n主辅料：布丁、奶茶汤(红茶汤、奶基底粉)\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": []
+      },
+      {
+        "productId": "12",
+        "productName": "芋圆奶茶",
+        "productCategoryId": "2",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "奶茶小团圆，软糯小芋圆\n主辅料：芋圆、奶茶汤(红茶汤、奶基底粉)\n杯型容量：中杯505mL\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准\n注：杯型容量数据基于相关国家标准存在合理偏差，芋圆或含少量芋头根茎纤维，可放心饮用",
+        "originPrice": 800,
+        "productTags": []
+      },
+      {
+        "productId": "13",
+        "productName": "芝士奶盖绿茶",
+        "productCategoryId": "2",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "cups": [
+          {
+            "specId": "1423938228389801986",
+            "specName": "中杯",
+            "specPrice": 800
+          },
+          {
+            "specId": "1423938191970660353",
+            "specName": "大杯",
+            "specPrice": 1000
+          }
+        ],
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "绵绵咸芝士，绿茶很惊喜！\n主辅料：绿茶汤、奶盖\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 800,
+        "productTags": []
+      }
+    ],
+    "cornerTag": {
+      "id": 110,
+      "content": "线上专属",
+      "shapeType": 2,
+      "bgColor": "#FC3F41",
+      "fontColor": "#ffffff",
+      "isRec": 0
+    }
+  },
+  {
+    "productCategoryId": "4",
+    "categoryNameSale": "当季新品",
+    "products": [
+      {
+        "productId": "17",
+        "productName": "雪王柠檬奶",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "雪王柠檬奶，清新谁不爱\n“柠檬奶”指柠檬风味含乳饮料。\n主辅料：香水柠檬、柠檬风味干酪厚乳饮料\n【杯型容量：中杯 505mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差",
+        "originPrice": 700,
+        "productTags": []
+      },
+      {
+        "productId": "18",
+        "productName": "柠檬奶咖啡",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "雪王柠檬奶，清新谁不爱\n“柠檬奶”指柠檬风味含乳饮料。\n主辅料：柠檬风味干酪厚乳饮料、鲜萃咖啡液\n【杯型容量：中杯 505mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差",
+        "originPrice": 800,
+        "productTags": []
+      },
+      {
+        "productId": "19",
+        "productName": "爆汁柠柚咖",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 720,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柚见白月光，蜜柚好清香\n主辅料：冷冻柚子果浆、香水柠檬、鲜萃咖啡液\n【杯型容量：中杯：杯容量505mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 800,
+        "cornerTag": {
+          "id": 97,
+          "content": "区域限定",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": null
+        },
+        "productTags": []
+      },
+      {
+        "productId": "20",
+        "productName": "柚子香柠茶",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柚见白月光，蜜柚好清香\n主辅料：冷冻柚子果浆、香水柠檬、绿茶汤\n【杯型容量：中杯：杯容量505mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "cornerTag": {
+          "id": 97,
+          "content": "区域限定",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": null
+        },
+        "productTags": []
+      },
+      {
+        "productId": "21",
+        "productName": "柚子轻乳茶",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柚见白月光，蜜柚好清香\n主辅料：冷冻柚子果浆、鲜牛乳奶基底、绿茶汤\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "cornerTag": {
+          "id": 97,
+          "content": "区域限定",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": null
+        },
+        "productTags": []
+      },
+      {
+        "productId": "22",
+        "productName": "芋圆奶绿",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "新品上市\n主辅料：芋圆、鲜牛乳奶基底、糯香绿茶汤\n【杯型容量：中杯 505mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": null
+      },
+      {
+        "productId": "23",
+        "productName": "苹果奶绿",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "你是我的小苹果\n主辅料：苹果浆饮料浓浆、鲜牛乳奶基底、绿茶汤\n注：限定款/普通款纸杯随机出餐，部分门店不参与，以门店实际为准。\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": []
+      },
+      {
+        "productId": "24",
+        "productName": "苹果冰美式",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "你是我的小苹果\n主辅料：苹果浆饮料浓浆、鲜萃咖啡液\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": []
+      },
+      {
+        "productId": "25",
+        "productName": "芒果啵啵",
+        "productCategoryId": "4",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "芒果好香\r\n主辅料：晶球、冷冻芒果果浆、糯香绿茶汤\r\n【杯型容量：大杯 660mL】\r\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\r\n注：杯型容量数据基于相关国家标准存在合理偏差",
+        "originPrice": 600,
+        "productTags": null
+      }
+    ]
+  },
+  {
+    "productCategoryId": "5",
+    "categoryNameSale": "清爽真果茶",
+    "products": [
+      {
+        "productId": "26",
+        "productName": "冰鲜柠檬水",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 400,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "大片柠檬看得见，现切现捣超新鲜\n主辅料：柠檬\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。\n",
+        "originPrice": 400,
+        "cornerTag": {
+          "id": 16,
+          "content": "镇店之宝",
+          "shapeType": 1,
+          "bgColor": "#FF0000",
+          "fontColor": "#FFFFFF",
+          "isRec": null
+        },
+        "productTags": [
+          {
+            "id": 1,
+            "content": "现切现捣",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          },
+          {
+            "id": 2,
+            "content": "年销量超10亿杯",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#C6574F"
+          }
+        ]
+      },
+      {
+        "productId": "27",
+        "productName": "棒打鲜橙",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "大片橙子真给力，一杯满满有维C\n主辅料：鲜橙、橙柚酱、绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。\n",
+        "originPrice": 600,
+        "productTags": [
+          {
+            "id": 10254,
+            "content": "现切鲜橙",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          },
+          {
+            "id": 10255,
+            "content": "大片果肉",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          }
+        ]
+      },
+      {
+        "productId": "28",
+        "productName": "满杯百香果(升级版)",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热（中杯）"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "满杯百香果，酸酸甜甜满杯香\n主辅料：椰果酱、珍珠、冷冻百香果浆/百香果果浆、绿茶汤\n注：热饮中不含绿茶汤\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n 【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": []
+      },
+      {
+        "productId": "29",
+        "productName": "柠檬绿茶",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 500,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柠檬绿茶，清爽小当家\n主辅料：柠檬、绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 500,
+        "productTags": []
+      },
+      {
+        "productId": "30",
+        "productName": "香柠绿茶",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 500,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "爆锤香水柠檬，清爽一口上头\n主辅料：香水柠檬、绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 500,
+        "productTags": null
+      },
+      {
+        "productId": "31",
+        "productName": "香柠百香果",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "爆锤香水柠檬，清爽一口上头\n主辅料：香水柠檬、椰果酱、冷冻百香果浆/百香果果浆、绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": null
+      },
+      {
+        "productId": "32",
+        "productName": "草莓啵啵",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 900,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "草莓啵啵，甜蜜啵一个\n主辅料：鲜橙、冷冻草莓果浆、晶球、绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。\n",
+        "originPrice": 900,
+        "productTags": null
+      },
+      {
+        "productId": "33",
+        "productName": "桃喜芒芒",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "芒果好香\r\n产品内含芒果肉,芒果过敏者慎用、蜜桃系列内含桃果皮，非外源异物，桃皮过敏者慎用\r\n主辅料：晶球、冷冻芒果丁、冷冻桃果浆、冷冻芒果果浆、绿茶汤\r\n【杯型容量：中杯：杯容量505mL】\r\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\r\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": [
+          {
+            "id": 10111,
+            "content": "食材新升级",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          },
+          {
+            "id": 10110,
+            "content": "自然香气",
+            "type": 1,
+            "bgColor": "#F6EAEA",
+            "fontColor": "#C6574F"
+          }
+        ]
+      },
+      {
+        "productId": "34",
+        "productName": "柠檬红茶",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 500,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柠檬红茶，清爽小当家\n主辅料：柠檬、红茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 500,
+        "cornerTag": {
+          "id": 48,
+          "content": "回归",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": null
+      },
+      {
+        "productId": "35",
+        "productName": "香柠红茶",
+        "productCategoryId": "5",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 500,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "脆啵啵",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "爆捶香水柠檬，清爽一口上头\n主辅料：香水柠檬、红茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 500,
+        "productTags": null
+      }
+    ],
+    "cornerTag": {
+      "id": 28,
+      "content": "柠檬水",
+      "shapeType": 2,
+      "bgColor": "#FDDD5F",
+      "fontColor": "#903C0F",
+      "isRec": 0
+    }
+  },
+  {
+    "productCategoryId": "6",
+    "categoryNameSale": "经典厚奶茶",
+    "products": [
+      {
+        "productId": "36",
+        "productName": "珍珠奶茶",
+        "productCategoryId": "6",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "cups": [
+          {
+            "specId": "1423938228389801986",
+            "specName": "中杯",
+            "specPrice": 600
+          },
+          {
+            "specId": "1423938191970660353",
+            "specName": "大杯",
+            "specPrice": 800
+          }
+        ],
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "珍珠Q弹，奶茶经典\n主辅料：珍珠、奶茶汤(红茶汤、奶基底粉)\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "cornerTag": {
+          "id": 18,
+          "content": "经典爆款",
+          "shapeType": 1,
+          "bgColor": "#FF0000",
+          "fontColor": "#FFFFFF",
+          "isRec": null
+        },
+        "productTags": []
+      },
+      {
+        "productId": "37",
+        "productName": "椰果奶茶",
+        "productCategoryId": "6",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "cups": [
+          {
+            "specId": "1423938228389801986",
+            "specName": "中杯",
+            "specPrice": 700
+          },
+          {
+            "specId": "1423938191970660353",
+            "specName": "大杯",
+            "specPrice": 800
+          }
+        ],
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "爽脆椰果粒，奶茶甜蜜蜜\n主辅料：椰果酱、奶茶汤(红茶汤、奶基底粉)\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": null
+      },
+      {
+        "productId": "38",
+        "productName": "芋圆奶茶",
+        "productCategoryId": "6",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "奶茶小团圆，软糯小芋圆\n主辅料：芋圆、奶茶汤(红茶汤、奶基底粉)\n杯型容量：中杯505mL\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准\n注：杯型容量数据基于相关国家标准存在合理偏差，芋圆或含少量芋头根茎纤维，可放心饮用",
+        "originPrice": 800,
+        "productTags": []
+      },
+      {
+        "productId": "39",
+        "productName": "原味奶茶",
+        "productCategoryId": "6",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "5",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "纯正奶茶味，好喝又纯粹\n主辅料：奶茶汤(红茶汤、奶基底粉)\n【杯型容量：中杯 505mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": null
+      },
+      {
+        "productId": "40",
+        "productName": "双拼奶茶(升级)",
+        "productCategoryId": "6",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "cups": [
+          {
+            "specId": "1423938228389801986",
+            "specName": "中杯",
+            "specPrice": 700
+          },
+          {
+            "specId": "1423938191970660353",
+            "specName": "大杯",
+            "specPrice": 800
+          }
+        ],
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "底料(2)",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "椰果"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "奶布丁."
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "珍珠"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "底料",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "奶布丁"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "椰果"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "珍珠"
+              }
+            ]
+          },
+          {
+            "attributeId": "3",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "7",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "9",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "4",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "10",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "11",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "12",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "13",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "14",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "一杯两种料，奶茶好味道\n主辅料：布丁、椰果酱、奶茶汤(红茶汤、奶基底粉)\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": null
+      },
+      {
+        "productId": "41",
+        "productName": "三拼霸霸奶茶(升级)",
+        "productCategoryId": "6",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "cups": [
+          {
+            "specId": "1423938191970660353",
+            "specName": "大杯",
+            "specPrice": 800
+          }
+        ],
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "布丁",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "三拼霸霸嚼嚼嚼，大杯奶茶超多料\n主辅料：布丁、珍珠、椰果酱、奶茶汤(红茶汤、奶基底粉)\n【杯型容量：大杯 660mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 800,
+        "productTags": null
+      }
+    ]
+  },
+  {
+    "productCategoryId": "7",
+    "categoryNameSale": "新鲜冰淇淋",
+    "products": [
+      {
+        "productId": "42",
+        "productName": "草莓摇摇奶昔",
+        "productCategoryId": "7",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              }
+            ]
+          }
+        ],
+        "productDesc": "一杯有三宝，喝前摇一摇\n主辅料：冰淇淋（奶昔粉）、冷冻草莓果浆、绿茶汤\n【杯型容量：U型杯 420ml】冰淇淋克重：115g-125g(不含杯）\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": null
+      },
+      {
+        "productId": "43",
+        "productName": "脆皮大圣代",
+        "productCategoryId": "7",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "巧克力脆皮嘎嘣脆\n温馨提示：①冰淇淋系列按克重标准出餐，可能存在空心或不完全满杯现象；②配送过程可能出现融化现象，敬请谅解\n主辅料：冰淇淋（奶昔粉）、苦甜巧克力酱（代可可脂巧克力)、冷冻草莓果浆、奥利奥饼干碎\n【杯型容量：U型杯 420ml】冰淇淋克重170g-190g（不含杯）\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": null
+      },
+      {
+        "productId": "44",
+        "productName": "雪王大圣代(奥利奥饼干风味)",
+        "productCategoryId": "7",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "布丁",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "5",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              }
+            ]
+          }
+        ],
+        "productAttrs": [],
+        "productDesc": "经典回归，奥利奥饼干风味\n温馨提示：①冰淇淋系列按克重标准出餐，可能存在空心或不完全满杯现象；②配送过程可能出现融化现象，敬请谅解\n主辅料：冰淇淋（奶昔粉）、巧克力风味饮料浓浆、奥利奥饼干碎\n【杯型容量：U型杯 420ml】冰淇淋克重170g-190g（不含杯）\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": null
+      },
+      {
+        "productId": "45",
+        "productName": "雪王大圣代(草莓)",
+        "productCategoryId": "7",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "奥利奥饼干碎",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "4",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "5",
+                "specName": "布丁",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [],
+        "productDesc": "草莓大圣代，一口吃到春天\n温馨提示：①冰淇淋系列按克重标准出餐，可能存在空心或不完全满杯现象；②配送过程可能出现融化现象，敬请谅解\n主辅料：冰淇淋（奶昔粉）、冷冻草莓果浆\n【杯型容量：U型杯 420ml】冰淇淋克重170g-190g（不含杯）\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "cornerTag": {
+          "id": 18,
+          "content": "经典爆款",
+          "shapeType": 1,
+          "bgColor": "#FF0000",
+          "fontColor": "#FFFFFF",
+          "isRec": null
+        },
+        "productTags": null
+      }
+    ]
+  },
+  {
+    "productCategoryId": "8",
+    "categoryNameSale": "轻乳系列",
+    "products": [
+      {
+        "productId": "46",
+        "productName": "柚子轻乳茶",
+        "productCategoryId": "8",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柚见白月光，蜜柚好清香\n主辅料：冷冻柚子果浆、鲜牛乳奶基底、绿茶汤\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "cornerTag": {
+          "id": 97,
+          "content": "区域限定",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": null
+        },
+        "productTags": []
+      },
+      {
+        "productId": "47",
+        "productName": "茉莉奶绿",
+        "productCategoryId": "8",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "好一朵美丽的茉莉花\n热量≈107大卡/杯，数值以茉莉奶绿(正常冰、不额外加糖)检测估算得出，仅供参考。茉莉奶绿专属杯/普通款杯子随机出餐，各门店专属款杯子数量存在差异，以门店实际为准；茉莉奶绿纸杯为包装容器类，因杯身印刷区域，请勿揭盖（膜）后直接饮用。\n主辅料：鲜牛乳奶基底、绿茶汤 \n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": [
+          {
+            "id": 10173,
+            "content": "0氢化植物油",
+            "type": 1,
+            "bgColor": "#E6F1CD",
+            "fontColor": "#5C8544"
+          },
+          {
+            "id": 10108,
+            "content": "0香精",
+            "type": 1,
+            "bgColor": "#E6F1CD",
+            "fontColor": "#5C8544"
+          },
+          {
+            "id": 10200,
+            "content": "0反式脂肪酸",
+            "type": 1,
+            "bgColor": "#E6F1CD",
+            "fontColor": "#5C8544"
+          }
+        ]
+      },
+      {
+        "productId": "48",
+        "productName": "苹果奶绿",
+        "productCategoryId": "8",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "你是我的小苹果\n主辅料：苹果浆饮料浓浆、鲜牛乳奶基底、绿茶汤\n注：限定款/普通款纸杯随机出餐，部分门店不参与，以门店实际为准。\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": []
+      },
+      {
+        "productId": "49",
+        "productName": "四季春轻乳茶",
+        "productCategoryId": "8",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "椰果",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "温热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "原叶四季春，轻乳轻负担\n主辅料：鲜牛乳奶基底、四季春茶汤\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": null
+      }
+    ],
+    "cornerTag": {
+      "id": 29,
+      "content": "茉莉奶绿",
+      "shapeType": 2,
+      "bgColor": "#67BE60",
+      "fontColor": "#FFFFFF",
+      "isRec": 0
+    }
+  },
+  {
+    "productCategoryId": "9",
+    "categoryNameSale": "雪王咖啡",
+    "products": [
+      {
+        "productId": "50",
+        "productName": "爆汁柠柚咖",
+        "productCategoryId": "9",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 720,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "柚见白月光，蜜柚好清香\n主辅料：冷冻柚子果浆、香水柠檬、鲜萃咖啡液\n【杯型容量：中杯：杯容量505mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 800,
+        "cornerTag": {
+          "id": 97,
+          "content": "区域限定",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": null
+        },
+        "productTags": []
+      },
+      {
+        "productId": "51",
+        "productName": "美式咖啡(升级版)",
+        "productCategoryId": "9",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 500,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "无糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "雪王咖啡，奋斗一杯\n主辅料：鲜萃咖啡液\n【杯型容量：中杯 505mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 500,
+        "productTags": []
+      },
+      {
+        "productId": "52",
+        "productName": "柠檬奶咖啡",
+        "productCategoryId": "9",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "雪王柠檬奶，清新谁不爱\n“柠檬奶”指柠檬风味含乳饮料。\n主辅料：柠檬风味干酪厚乳饮料、鲜萃咖啡液\n【杯型容量：中杯 505mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差",
+        "originPrice": 800,
+        "productTags": []
+      },
+      {
+        "productId": "53",
+        "productName": "苹果冰美式",
+        "productCategoryId": "9",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "你是我的小苹果\n主辅料：苹果浆饮料浓浆、鲜萃咖啡液\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": []
+      },
+      {
+        "productId": "54",
+        "productName": "葡萄冰美式",
+        "productCategoryId": "9",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 600,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "雪王咖啡，奋斗一杯\n *真实葡萄果汁指产品原料中所使用的葡萄果汁(浆)，总含量≥90%。\n主辅料：冷冻红葡萄汁饮料、鲜萃咖啡液\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 600,
+        "productTags": [
+          {
+            "id": 10250,
+            "content": "果咖新品",
+            "type": 1,
+            "bgColor": "#F0EBE2",
+            "fontColor": "#A98656"
+          },
+          {
+            "id": 10251,
+            "content": "真实葡萄果汁",
+            "type": 1,
+            "bgColor": "#F0EBE2",
+            "fontColor": "#A98656"
+          }
+        ]
+      },
+      {
+        "productId": "55",
+        "productName": "拿铁咖啡(新)",
+        "productCategoryId": "9",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 700,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "雪王咖啡，奋斗一杯\n咖啡杯切换期间，拿铁咖啡出杯杯型容量存在区别（分为420mL\\505mL），具体以门店实际售卖为准\n主辅料：鲜萃咖啡液、鲜牛乳奶基底\n【杯型容量：拿铁咖啡杯：杯容量420mL】\n【杯型容量】即杯容积，非实际含量。为避免过满无法封杯或撒漏，可能存在不完全满杯情况，克重为预估出餐量参考数据，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 700,
+        "productTags": [
+          {
+            "id": 10246,
+            "content": "手工滴滤",
+            "type": 1,
+            "bgColor": "#F0EBE2",
+            "fontColor": "#A98656"
+          },
+          {
+            "id": 10247,
+            "content": "400度热风循环烘焙",
+            "type": 1,
+            "bgColor": "#F0EBE2",
+            "fontColor": "#A98656"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productCategoryId": "10",
+    "categoryNameSale": "生打椰椰",
+    "products": [
+      {
+        "productId": "56",
+        "productName": "港式杨枝甘露(新)",
+        "productCategoryId": "10",
+        "productLogo": "/static/images/menu/products/2.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 900,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "升级杨枝甘露，大果肉厚椰乳\n产品内含芒果肉,芒果过敏者慎用\n主辅料：芋圆、椰果酱、冷冻芒果果浆、冷冻芒果丁、鲜牛乳奶基底、厚椰乳\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 900,
+        "productTags": null
+      },
+      {
+        "productId": "57",
+        "productName": "椰椰拿铁",
+        "productCategoryId": "10",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 800,
+        "productSpecs": [],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "不额外加糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "雪王咖啡，奋斗一杯\n主辅料：鲜萃咖啡液、鲜牛乳奶基底、厚椰乳\n【杯型容量：中杯 505mL】【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。 为避免饮品过满无法封杯或撒漏，可能存在不完全杯满情况，实际含量请以门店出餐为准。 注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 800,
+        "productTags": []
+      }
+    ]
+  },
+  {
+    "productCategoryId": "11",
+    "categoryNameSale": "原叶纯茶",
+    "products": [
+      {
+        "productId": "58",
+        "productName": "茉莉绿茶",
+        "productCategoryId": "11",
+        "productLogo": "/static/images/menu/products/4.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 400,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "珍珠",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "无糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "花香茶香，双倍清香\n主辅料：绿茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 400,
+        "cornerTag": {
+          "id": 19,
+          "content": "小众宝藏",
+          "shapeType": 1,
+          "bgColor": "#84C27C",
+          "fontColor": "#FFFFFF",
+          "isRec": null
+        },
+        "productTags": null
+      },
+      {
+        "productId": "59",
+        "productName": "蜜雪原叶红茶",
+        "productCategoryId": "11",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 400,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 2,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              },
+              {
+                "specId": "3",
+                "specName": "珍珠",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "无糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "蜜雪红茶，原叶好茶\n主辅料：红茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 400,
+        "cornerTag": {
+          "id": 48,
+          "content": "回归",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": null
+      },
+      {
+        "productId": "60",
+        "productName": "高山四季春茶",
+        "productCategoryId": "11",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 400,
+        "productSpecs": [
+          {
+            "specId": "1",
+            "specName": "加料",
+            "minSelect": 0,
+            "maxSelect": 1,
+            "multiSelect": 1,
+            "specs": [
+              {
+                "specId": "1",
+                "specName": "椰果",
+                "specPrice": 100
+              },
+              {
+                "specId": "2",
+                "specName": "珍珠",
+                "specPrice": 100,
+                "cornerTag": {
+                  "id": 13,
+                  "content": "推荐",
+                  "shapeType": 2,
+                  "bgColor": "#E60012",
+                  "fontColor": "#FFFFFF",
+                  "isRec": null
+                }
+              },
+              {
+                "specId": "3",
+                "specName": "脆啵啵",
+                "specPrice": 100
+              }
+            ]
+          }
+        ],
+        "productAttrs": [
+          {
+            "attributeId": "1",
+            "attributeName": "温度",
+            "productAttrs": [
+              {
+                "attributeId": "1",
+                "attributeName": "正常冰"
+              },
+              {
+                "attributeId": "2",
+                "attributeName": "少冰"
+              },
+              {
+                "attributeId": "3",
+                "attributeName": "常温"
+              },
+              {
+                "attributeId": "4",
+                "attributeName": "热"
+              }
+            ]
+          },
+          {
+            "attributeId": "2",
+            "attributeName": "糖度",
+            "productAttrs": [
+              {
+                "attributeId": "4",
+                "attributeName": "正常糖"
+              },
+              {
+                "attributeId": "5",
+                "attributeName": "七分糖"
+              },
+              {
+                "attributeId": "6",
+                "attributeName": "五分糖"
+              },
+              {
+                "attributeId": "7",
+                "attributeName": "三分糖"
+              },
+              {
+                "attributeId": "8",
+                "attributeName": "无糖"
+              }
+            ]
+          }
+        ],
+        "productDesc": "单纯想喝茶，就喝四季春\n主辅料：四季春茶汤\n【杯型容量：大杯 660mL】\n【杯型容量】即杯容积/杯容量，为预估出餐量参考数据，非实际含量。\n为避免饮品过满无法封杯或撒漏，可能存在不完全满杯情况，实际含量请以门店出餐为准。\n注：杯型容量数据基于相关国家标准存在合理偏差。",
+        "originPrice": 400,
+        "productTags": []
+      }
+    ]
+  },
+  {
+    "productCategoryId": "12",
+    "categoryNameSale": "零食茶包",
+    "products": [
+      {
+        "productId": "61",
+        "productName": "Q弹面筋卷",
+        "productCategoryId": "12",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 100,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "口袋装烧烤，美味忍不了\n面筋卷卷卷，香辣又Q弹\n筋道紧实，嚼劲儿十足！\n注：因产品调整，本品存在多种包装版本。具体以下单门店实际售卖为准。\n致敏物质提示：含有麸质的谷物及制品、大豆及其制品。\n规格：25g/袋\n保质期：6个月",
+        "originPrice": 100,
+        "cornerTag": {
+          "id": 80,
+          "content": "0元兑换",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": [
+          {
+            "id": 10164,
+            "content": "雪王币0元兑",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#DE4362"
+          }
+        ]
+      },
+      {
+        "productId": "62",
+        "productName": "香瓜子(五香味)",
+        "productCategoryId": "12",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 100,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "从这一嗑，脆不能停！\n优选大颗葵花子，饱满香脆\n经典五香味，匠心煮制，香味入仁\n颗颗大满足，嗑到停不下来！\n注：因产品调整，本品存在多种包装版本。具体以下单门店实际售卖为准。\n致敏物质提示：本品含有葵花籽。\n温馨提示：本产品不适宜5周岁以下儿童食用。\n注意事项：内部包含吸氧剂，请勿食用。\n规格：25g/袋\n保质期：6个月",
+        "originPrice": 100,
+        "cornerTag": {
+          "id": 80,
+          "content": "0元兑换",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": [
+          {
+            "id": 10164,
+            "content": "雪王币0元兑",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#DE4362"
+          }
+        ]
+      },
+      {
+        "productId": "63",
+        "productName": "爽脆魔芋(甜辣味)",
+        "productCategoryId": "12",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 100,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "口感爽脆，鲜辣带劲\n精选优质魔芋，美味撩舌\n甄选品质辣椒，辣香醇厚\n便携小包装，随吃随拿\n致敏物质提示：本产品含有大豆制品。\n温馨提示：如发现有胀袋、漏气，请勿食用；开袋后请及时食用完毕；本品为魔芋制品，不建议多食用。\n规格：20g/袋\n保质期：9个月",
+        "originPrice": 100,
+        "cornerTag": {
+          "id": 80,
+          "content": "0元兑换",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": [
+          {
+            "id": 10164,
+            "content": "雪王币0元兑",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#DE4362"
+          }
+        ]
+      },
+      {
+        "productId": "64",
+        "productName": "雪花酥(蔓越莓味)",
+        "productCategoryId": "12",
+        "productLogo": "/static/images/menu/products/3.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 100,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "雪王雪花酥，一口大满足\n浓郁奶香中包裹真实蔓越莓干\n甜而不腻有嚼劲，厚实一大块，满满超有料！\n过敏原信息：含有小麦、鸡蛋制品和乳制品成分。\n规格：27g/袋\n保质期：6个月",
+        "originPrice": 100,
+        "cornerTag": {
+          "id": 80,
+          "content": "0元兑换",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": [
+          {
+            "id": 10164,
+            "content": "雪王币0元兑",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#DE4362"
+          }
+        ]
+      },
+      {
+        "productId": "65",
+        "productName": "素毛肚(麻辣味)",
+        "productCategoryId": "12",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 100,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "片片饱满，入口脆弹\n麻辣爽口，鲜香入味\n便携小包装，随吃随拿\n致敏原信息：本产品含有大豆制品、墨鱼汁制品。\n温馨提示：如发现有胀袋、漏气，请勿食用；开袋后请及时食用完毕；本品为魔芋制品，不建议多食用。\n规格：20g/袋\n保质期：9个月",
+        "originPrice": 100,
+        "cornerTag": {
+          "id": 80,
+          "content": "0元兑换",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": [
+          {
+            "id": 10164,
+            "content": "雪王币0元兑",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#DE4362"
+          }
+        ]
+      },
+      {
+        "productId": "66",
+        "productName": "雪王麻辣棒",
+        "productCategoryId": "12",
+        "productLogo": "/static/images/menu/products/5.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 100,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "真麻真辣，劲爽过瘾！\n非油炸工艺，0甜蜜素，0反式脂肪酸\n甄选好原料，根根好味道\n独立小包装，开袋即食，美味随时享\n注：因产品调整，本品存在多种包装版本。具体以下单门店实际售卖为准。\n致敏物质提示：本产品含小麦粉、大豆及其制品。\n规格：20g/袋\n保质期：5个月",
+        "originPrice": 100,
+        "cornerTag": {
+          "id": 80,
+          "content": "0元兑换",
+          "shapeType": 1,
+          "bgColor": "#FC3F41",
+          "fontColor": "#ffffff",
+          "isRec": 0
+        },
+        "productTags": [
+          {
+            "id": 10164,
+            "content": "雪王币0元兑",
+            "type": 1,
+            "bgColor": "#FFF6F6",
+            "fontColor": "#DE4362"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productCategoryId": "13",
+    "categoryNameSale": "文创周边",
+    "products": [
+      {
+        "productId": "67",
+        "productName": "雪王百变日常手办2",
+        "productCategoryId": "13",
+        "productLogo": "/static/images/menu/products/1.jpg",
+        "productImg": "/static/images/menu/products/detail.jpg",
+        "productPrice": 990,
+        "productSpecs": [],
+        "productAttrs": [],
+        "productDesc": "雪王盲盒开，生活添可爱\n10种款式随机掉落，快乐永远下一盒\n\n盲盒规则：\n雪王百变日常2系列盲盒共10种款式\n包含9个常规款（获得概率为1:9)和一个隐藏款（获得概率为1:27)\n*概率数据来源于该产品每箱规格为54个，其中2个隐藏款，其余均为常规款\n\n主要材质：塑胶PVC/ABS/钢\n适用年龄：8周岁以上",
+        "originPrice": 990,
+        "productTags": null
+      }
+    ]
+  }
+]

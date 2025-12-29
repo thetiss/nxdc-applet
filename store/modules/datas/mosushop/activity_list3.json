@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "image": "/pages/activity/static/mosushop/images/8.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王袋装茶1包",
+    "salePrice": null,
+    "credits": 4400
+  },
+  {
+    "id": 2,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王黑咖啡",
+    "salePrice": null,
+    "credits": 4950
+  },
+  {
+    "id": 3,
+    "image": "/pages/activity/static/mosushop/images/8.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王甜蜜茶（7种口味）",
+    "salePrice": null,
+    "credits": 6450
+  },
+  {
+    "id": 4,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王果茶混享装",
+    "salePrice": null,
+    "credits": 9900
+  },
+  {
+    "id": 5,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王拿铁咖啡",
+    "salePrice": null,
+    "credits": 6450
+  },
+  {
+    "id": 6,
+    "image": "/pages/activity/static/mosushop/images/8.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王茉莉奶绿1盒",
+    "salePrice": null,
+    "credits": 9950
+  },
+  {
+    "id": 7,
+    "image": "/pages/activity/static/mosushop/images/6.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王花果茶",
+    "salePrice": null,
+    "credits": 4950
+  },
+  {
+    "id": 8,
+    "image": "/pages/activity/static/mosushop/images/8.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王茉莉黑咖啡",
+    "salePrice": null,
+    "credits": 5950
+  },
+  {
+    "id": 9,
+    "image": "/pages/activity/static/mosushop/images/8.jpg",
+    "tagClasses": null,
+    "tagText": ",null",
+    "title": "雪王橙C美式",
+    "salePrice": null,
+    "credits": 6450
+  }
+]
